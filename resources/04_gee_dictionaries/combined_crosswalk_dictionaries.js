@@ -1073,11 +1073,11 @@ var statcan_can_marine_2023 = {
   vector_raster: 'Raster',
   ee_asset_id: repository.data_catalogue.statcan_can_marine_2023,
   band_layer_name: [''],
-  in_class_field_name: ['Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code'],
-  in_class_value: [1, 11, 12, 13, 2, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 3, 4, 5, 1, 2, 3, 4, 5],
-  pixel_value: [170, 125, 255, 255, 120, 145, 146, 146, 143, 143, 143, 144, 255, 255, 255, 255, 121, 124, 138, 137, 136, 135, 135],
-  efg_names: ['Coastal saltmarshes and reedbeds', 'Subtidal rocky reefs', 'Not referable', 'Not referable', 'Seagrass meadows', 'Abyssal plains', 'Seamounts, ridges and plateaus', 'Seamounts, ridges and plateaus', 'Continental and island slopes', 'Continental and island slopes', 'Continental and island slopes', 'Submarine canyons', 'Not referable', 'Not referable', 'Not referable', 'Not referable', 'Kelp forests', 'Photo-limited marine animal forests', 'Abyssopelagic ocean waters', 'Bathypelagic ocean waters', 'Mesopelagic ocean water', 'Epipelagic ocean waters', 'Epipelagic ocean waters'],
-  efg_codes: ['MFT1.3', 'M1.6', 'NOTREF', 'NOTREF', 'M1.1', 'M3.3', 'M3.4', 'M3.4', 'M3.1', 'M3.1', 'M3.1', 'M3.2', 'NOTREF', 'NOTREF', 'NOTREF', 'NOTREF', 'M1.2', 'M1.5', 'M2.4', 'M2.3', 'M2.2', 'M2.1', 'M2.1']
+  in_class_field_name: ['Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code'],
+  in_class_value: [1, 11, 12, 13, 2, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 3, 4, 5],
+  pixel_value: [170, 255, 125, 126, 120, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 120, 121, 124],
+  efg_names: ['Coastal saltmarshes and reedbeds', 'Not referable', 'Subtidal rocky reefs', 'Subtidal sand beds', 'Seagrass meadows', 'Not referable', 'Not referable', 'Not referable', 'Not referable', 'Not referable', 'Not referable', 'Not referable', 'Not referable', 'Not referable', 'Not referable', 'Seagrass meadows', 'Kelp forests', 'Photo-limited marine animal forests'],
+  efg_codes: ['MFT1.3', 'NOTREF', 'M1.6', 'M1.7', 'M1.1', 'NOTREF', 'NOTREF', 'NOTREF', 'NOTREF', 'NOTREF', 'NOTREF', 'NOTREF', 'NOTREF', 'NOTREF', 'NOTREF', 'M1.1', 'M1.2', 'M1.5']
 };
 
 //syke_finland_eco_2018b
