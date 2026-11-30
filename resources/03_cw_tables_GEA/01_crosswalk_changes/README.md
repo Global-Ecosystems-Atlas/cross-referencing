@@ -1,3 +1,14 @@
+### Cross referencing pipeline run no. 139 on 2026-11-30 10:41 AM AEST
+
+**Changes made**
+- resources/03_cw_tables_GEA
+
+**New folders created**
+- resources/03_cw_tables_GEA/statcan_can_lcov_2025
+- resources/03_cw_tables_GEA/statcan_can_lcov_2025/per_layer_name
+
+---
+
 ### Cross referencing pipeline run no. 137 on 2026-11-30 09:59 AM AEST
 
 **Changes made**
