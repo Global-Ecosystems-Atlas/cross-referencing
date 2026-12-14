@@ -1,3 +1,16 @@
+### Cross referencing pipeline run no. 141 on 2026-12-14 02:07 PM AEST
+
+**Changes made**
+- resources/03_cw_tables_GEA
+- resources/03_cw_tables_GEA/dea_botsw_eco_2022
+- resources/03_cw_tables_GEA/dea_botsw_eco_2022/per_layer_name
+
+**New folders created**
+- resources/03_cw_tables_GEA/nust_namibia_eco_2026
+- resources/03_cw_tables_GEA/nust_namibia_eco_2026/per_layer_name
+
+---
+
 ### Cross referencing pipeline run no. 140 on 2026-12-14 11:32 AM AEST
 
 **Changes made**
