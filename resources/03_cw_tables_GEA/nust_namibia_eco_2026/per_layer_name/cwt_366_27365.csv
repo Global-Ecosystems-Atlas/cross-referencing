@@ -1,0 +1,204 @@
+crossref_date,crossref_by,GET_vsn,Source_ID,data_id_code,layer_id,layer_name,in_class_field_name,in_class_value,in_class_description,in_class_description_detail,efg_code,efg_name,efg_description,pixel_value
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,BTrb,Coastal Reed Beds,NA,MFT1.3,Coastal saltmarshes and reedbeds,MFT1.3 Coastal saltmarshes and reedbeds,170
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,BTsm,Coastal Salt Marshes and Pans,NA,MFT1.3,Coastal saltmarshes and reedbeds,MFT1.3 Coastal saltmarshes and reedbeds,170
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,CScm,Cuvelai Mopane Savanna,NA,NOTREF,Not referable,Not referable,255
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,CSmo,Mixed Mopane Savanna,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,CSmp,Makalani - Pan Savanna,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,CSsm,Sandy Mopane Savanna,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DGbv,Beesvlakte,NA,T5.1,Semi-desert steppe,T5.1 Semi-desert steppe,30
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DGgwp,Grunau/Warmbad Plains,NA,T5.1,Semi-desert steppe,T5.1 Semi-desert steppe,30
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DGkv,Kaoko Valley Grasslands,NA,T5.1,Semi-desert steppe,T5.1 Semi-desert steppe,30
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DGvn,Vornamib Plains,NA,T5.1,Semi-desert steppe,T5.1 Semi-desert steppe,30
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DGwk,Western Kalahari Outliers,NA,T5.1,Semi-desert steppe,T5.1 Semi-desert steppe,30
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DSck,Central Kaoko Mountainveld,NA,T5.2,Succulent or Thorny deserts and semi-deserts,T5.2 Succulent or Thorny deserts and semi-deserts,31
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DSep,Etendeka Plateaux,NA,T5.2,Succulent or Thorny deserts and semi-deserts,T5.2 Succulent or Thorny deserts and semi-deserts,31
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DSgs,Goantagab Shrubveld,NA,T5.2,Succulent or Thorny deserts and semi-deserts,T5.2 Succulent or Thorny deserts and semi-deserts,31
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DShbv,Hardap Broken Veld,NA,T5.2,Succulent or Thorny deserts and semi-deserts,T5.2 Succulent or Thorny deserts and semi-deserts,31
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DSka,Klein Aub Broken Veld,NA,T5.2,Succulent or Thorny deserts and semi-deserts,T5.2 Succulent or Thorny deserts and semi-deserts,31
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DSkh,Khomas Hochland Escarpment,NA,T5.2,Succulent or Thorny deserts and semi-deserts,T5.2 Succulent or Thorny deserts and semi-deserts,31
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DSkp,Kalkrand,NA,T5.2,Succulent or Thorny deserts and semi-deserts,T5.2 Succulent or Thorny deserts and semi-deserts,31
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DSkr,Kunene River Gorge,NA,T5.2,Succulent or Thorny deserts and semi-deserts,T5.2 Succulent or Thorny deserts and semi-deserts,31
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DSlk,Lower Khomas,NA,T5.2,Succulent or Thorny deserts and semi-deserts,T5.2 Succulent or Thorny deserts and semi-deserts,31
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DSmr,Maltahohe Ranteveld,NA,T5.2,Succulent or Thorny deserts and semi-deserts,T5.2 Succulent or Thorny deserts and semi-deserts,31
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DSnr,Namib Rand Inselbergs,NA,T5.2,Succulent or Thorny deserts and semi-deserts,T5.2 Succulent or Thorny deserts and semi-deserts,31
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DSop,Otjiha Plains,NA,T5.2,Succulent or Thorny deserts and semi-deserts,T5.2 Succulent or Thorny deserts and semi-deserts,31
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DSot,Otjihipa Escarpment,NA,T5.2,Succulent or Thorny deserts and semi-deserts,T5.2 Succulent or Thorny deserts and semi-deserts,31
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DSotj,Otjimbingwe Plains,NA,T5.2,Succulent or Thorny deserts and semi-deserts,T5.2 Succulent or Thorny deserts and semi-deserts,31
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DSsp,Spreetshoogte Escarpment,NA,T5.2,Succulent or Thorny deserts and semi-deserts,T5.2 Succulent or Thorny deserts and semi-deserts,31
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DSuo,Usakos Thorny Shrubveld,NA,T5.2,Succulent or Thorny deserts and semi-deserts,T5.2 Succulent or Thorny deserts and semi-deserts,31
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,DSwk,Western Kaoko Escarpment,NA,T5.2,Succulent or Thorny deserts and semi-deserts,T5.2 Succulent or Thorny deserts and semi-deserts,31
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,FPch,Chobe Swamp Grasslands,NA,TF1.4,Seasonal floodplain marshes,TF1.4 Seasonal floodplain marshes,73
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,FPkw,Kwando Floodplain Grasslands,NA,TF1.4,Seasonal floodplain marshes,TF1.4 Seasonal floodplain marshes,73
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,FPll,Liambezi - Linyanti Grasslands,NA,TF1.4,Seasonal floodplain marshes,TF1.4 Seasonal floodplain marshes,73
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,FPnr,Nkasa Rupara Grasslands,NA,TF1.4,Seasonal floodplain marshes,TF1.4 Seasonal floodplain marshes,73
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,FPok,Okavango Floodplains,NA,TF1.4,Seasonal floodplain marshes,TF1.4 Seasonal floodplain marshes,73
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,FPop,Okavango Panhandle,NA,TF1.4,Seasonal floodplain marshes,TF1.4 Seasonal floodplain marshes,73
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,FPzf,Zambezi Floodplains,NA,TF1.4,Seasonal floodplain marshes,TF1.4 Seasonal floodplain marshes,73
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,HDah,Alluvial Hummock Shrublands,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,HDbs,Beach Succulent Shrubveld,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,HDccp,Central Namib Coastal Plains,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,HDcpi,Namib Peneplain Inselbergs,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,HDcpp,Central Namib Peneplains,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,HDei,Inselbergs of the Namib Erg,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,HDgt,Garub - Tsaus Plains,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,HDhbv,Hunkab Broken Veld,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,HDlf,Namib Lichen Fields,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,HDluv,Lower Ugab Valley,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,HDmb,Damara Milkbush Slopes,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,HDncp,Northern Namib Coastal Plains,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,HDnpp,Northern Namib Peneplains,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,HDnsp,Northern Namib Sandy Plains,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,HDrg,Namib River Gorges,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,HDrv,River Valley Sediment Plains,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,HDsbv,Sarusas Broken Veld,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,HGkv,Kavango Omirimbi,NA,TF1.5,Episodic arid floodplains,TF1.5 Episodic arid floodplains,74
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,HGom,Omaheke Omirimbi,NA,TF1.5,Episodic arid floodplains,TF1.5 Episodic arid floodplains,74
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,HGot,Omatako Omuramba,NA,TF1.5,Episodic arid floodplains,TF1.5 Episodic arid floodplains,74
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,KDaa,Ai-Ais Broken Veld,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,KDas,Aussenkehr Plains,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,KDfsh,Feldschuhhorn Plateau,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,KDne,Naute Erosion Plains,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,KDov,Orange River Valley,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,KVmt,Western Mopane - Purple-pod Bushveld,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,KVtp,Eastern Purple-Pod Thickets,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,KWbw,Bwabwata Dunefield,NA,T4.2,Pyric tussock savannas,T4.2 Pyric tussock savannas,23
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,KWiw,Impalila Woodlands,NA,T4.2,Pyric tussock savannas,T4.2 Pyric tussock savannas,23
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,KWk,Kavango Woodlands,NA,T4.2,Pyric tussock savannas,T4.2 Pyric tussock savannas,23
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,KWkr,Kwando Riverine Woodlands,NA,T4.2,Pyric tussock savannas,T4.2 Pyric tussock savannas,23
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,KWmw,Maningimanzi Woodland,NA,T4.2,Pyric tussock savannas,T4.2 Pyric tussock savannas,23
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,KWok,Okavango Riverine Woodlands,NA,T4.2,Pyric tussock savannas,T4.2 Pyric tussock savannas,23
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,KWzt,Zambezi Teak Woodlands,NA,T4.2,Pyric tussock savannas,T4.2 Pyric tussock savannas,23
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,Lnn,Nyae-Nyae Panveld,NA,F2.3,Seasonal freshwater lakes,F2.3 Seasonal freshwater lakes,94
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,Lop,Lake Oponono,NA,F2.3,Seasonal freshwater lakes,F2.3 Seasonal freshwater lakes,94
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MGg,Gamsberg Plateau,NA,T4.5,Temperate subhumid grasslands,T4.5 Temperate subhumid grasslands,26
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MGk,Karasberg Plateau,NA,T4.5,Temperate subhumid grasslands,T4.5 Temperate subhumid grasslands,26
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MGs,Sommerau Grasslands,NA,T4.5,Temperate subhumid grasslands,T4.5 Temperate subhumid grasslands,26
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MPck,Central Kaokoveld,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MPdg,Etosha Dwarfshrub And Grassy Plains,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MPee,Epupa Erosion Plains,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MPes,Etosha Shrub Mopaneveld,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MPhbv,Hobatere Broken Veld,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MPhf,Hoarusib Floodplain Valley,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MPkm,Kamanjab Mopaneveld,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MPnk,Northern Kaokoveld,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MPop,Opuwo Plains,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MPsk,Eastern Sandy Kaokoveld,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MPsw,Sesfontein - Warmquelle Valleys,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MPuh,Upper Huab Plains,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MPuv,Vingerklip Valley,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVah,Aha Mountains,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVam,Auas Mountains,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVba,Baynes Mountains,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVbr,Brandberg Massif,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVdg,Dordabis - Gobabis Ranges,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVer,Erongo Massif,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVkh,Khomas Hochland,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVkk,Kaoko Karst,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVkm,Karibib Marble Ranges,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVnk,Naukluft Mountains,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVom,Omatako Inselberg Complex,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVop,Oanob Plateau,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVov,Otavi Mountains,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVp,Paresis,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVsk,Southern Khomas,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVsw,South-Western Karstveld,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVwb,Waterberg and Etjo Plateaux,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVwe,Western Etosha Karst,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVwt,Wilhelmstal Mountains,NA,NOTREF,Not referable,Not referable,255
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVxm,Khorixas Mopaneveld,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,MVz,Zebra Mountains,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NKak,Aroab Kalahari Plains,NA,T5.1,Semi-desert steppe,T5.1 Semi-desert steppe,30
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NKap,Asab Plains,NA,T5.1,Semi-desert steppe,T5.1 Semi-desert steppe,30
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NKbbv,Bethanie Broken Veld,NA,T5.1,Semi-desert steppe,T5.1 Semi-desert steppe,30
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NKbk,Brukkaros,NA,T5.1,Semi-desert steppe,T5.1 Semi-desert steppe,30
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NKbp,Blydverwagt Plateau,NA,T5.1,Semi-desert steppe,T5.1 Semi-desert steppe,30
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NKhp,Huib-Hoch Plateau,NA,T5.1,Semi-desert steppe,T5.1 Semi-desert steppe,30
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NKkbv,Karas Tablelands,NA,T5.1,Semi-desert steppe,T5.1 Semi-desert steppe,30
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NKkkm,Klein Karasberg,NA,T5.2,Succulent or Thorny deserts and semi-deserts,T5.2 Succulent or Thorny deserts and semi-deserts,31
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NKkkv,Keetmanshoop Koppieveld,NA,T5.1,Semi-desert steppe,T5.1 Semi-desert steppe,30
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NKkm,Groot Karasberg,NA,T5.1,Semi-desert steppe,T5.1 Semi-desert steppe,30
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NKkp,Kleinvaalgras Plains,NA,T5.1,Semi-desert steppe,T5.1 Semi-desert steppe,30
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NKmp,Maltahohe Vloere,NA,T5.1,Semi-desert steppe,T5.1 Semi-desert steppe,30
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NKsp,Schwarzrand,NA,T5.1,Semi-desert steppe,T5.1 Semi-desert steppe,30
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NKte,Zaris Escarpment,NA,T5.1,Semi-desert steppe,T5.1 Semi-desert steppe,30
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NKuk,Upper Konkiep Catchment,NA,T5.1,Semi-desert steppe,T5.1 Semi-desert steppe,30
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NKwp,Witrand,NA,T5.1,Semi-desert steppe,T5.1 Semi-desert steppe,30
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NScd,Chameis Dune Field,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NSed,Engo Dune Field,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NShv,Hartmann's Valley,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NSkd,Kunene Dune Field,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NSne,Namib Erg,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NSob,Obib Dune Field,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NSrk,Orange / Roter Kamm Dunefield,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,NStd,Terrace Bay Dune Field,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,Pa,Aminuis Panveld,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,Pbl,Blinkpan,NA,F2.7,Ephemeral salt lakes,F2.7 Ephemeral salt lakes,98
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,Pbp,Bullsport Pan,NA,F2.7,Ephemeral salt lakes,F2.7 Ephemeral salt lakes,98
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,Pd,Desert Vleys,NA,F2.7,Ephemeral salt lakes,F2.7 Ephemeral salt lakes,98
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,Pet,Etosha and associated Pans,NA,F2.7,Ephemeral salt lakes,F2.7 Ephemeral salt lakes,98
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,Pgp,Grootpan,NA,F2.7,Ephemeral salt lakes,F2.7 Ephemeral salt lakes,98
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,Php,Haribes Pan,NA,F2.7,Ephemeral salt lakes,F2.7 Ephemeral salt lakes,98
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,Pk,Kleinvaalgras Pans,NA,F2.7,Ephemeral salt lakes,F2.7 Ephemeral salt lakes,98
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,Pop,Ohangwena Pans,NA,F2.7,Ephemeral salt lakes,F2.7 Ephemeral salt lakes,98
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,Psk,Southern Kalahari Pans,NA,F2.7,Ephemeral salt lakes,F2.7 Ephemeral salt lakes,98
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,Pw,Witrand Pans,NA,F2.7,Ephemeral salt lakes,F2.7 Ephemeral salt lakes,98
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,RG,Orange River,NA,F1.2,Permanent lowland rivers,F1.2 Permanent lowland rivers,82
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,RO,Okavango River,NA,F1.2,Permanent lowland rivers,F1.2 Permanent lowland rivers,82
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,RVc,Central River Systems,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,RVka,Southern Kalahari River Systems,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,RVkk,Kaokoveld River Systems,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,RVkv,Konkiep Valley,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,RVoo,Omuramba Ovambo,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,RVs,Southern River Systems,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,RVw,Western Desert River Systems,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,RZ,Zambezi and Chobe Rivers,NA,F1.2,Permanent lowland rivers,F1.2 Permanent lowland rivers,82
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,Rku,Kunene River,NA,F1.2,Permanent lowland rivers,F1.2 Permanent lowland rivers,82
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,Rkw,Kwando/Linyanti River,NA,F1.2,Permanent lowland rivers,F1.2 Permanent lowland rivers,82
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SGan,Andoni Grasslands,NA,TF1.5,Episodic arid floodplains,TF1.5 Episodic arid floodplains,74
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SGek,Ekuma Grasslands,NA,TF1.5,Episodic arid floodplains,TF1.5 Episodic arid floodplains,74
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SGgm,Gunkwe Mulapos,NA,TF1.5,Episodic arid floodplains,TF1.5 Episodic arid floodplains,74
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SGok,Okondeka Duneveld,NA,TF1.5,Episodic arid floodplains,TF1.5 Episodic arid floodplains,74
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SGos,Iishana Grasslands,NA,TF1.5,Episodic arid floodplains,TF1.5 Episodic arid floodplains,74
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKam,Aus Mountains,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKarm,Aurus Mountains,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKbb,Boegoeberg,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKbf,Bogenfels Coastal Plains,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKcsp,Central Tsau//Khaeb Sandy Plains,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKdw,Dicker Wilhelm,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKei,Eastern Tsau//Khaeb Inselbergs,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKgt,Grillental,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKhm,Huns Mountains,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKkh,Klinghardt Mountains,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKkk,Kaukausib,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKlp,Luderitz Peninsula,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKnbv,Northern Tsau//Khaeb Broken Plains,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKnk,Namuskluft,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKnsp,Northern Tsau//Khaeb Sand Plains,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKob,Obib Mountains,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKocp,Oranjemund Coastal Plains,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKov,Lower Orange Sandy Valleys,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKpi,Penguin Islands,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKsc,Schakalsberge,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKsm,Schwarzkluft Mountains,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SKss,Skilpad Slopes,NA,T5.5,Hyper-arid deserts,T5.5 Hyper-arid deserts,34
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SVds,Drimiopsis Sandveld,NA,T4.2,Pyric tussock savannas,T4.2 Pyric tussock savannas,23
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SVet,Etosha Sandveld,NA,T4.2,Pyric tussock savannas,T4.2 Pyric tussock savannas,23
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SVmb,Mangetti Bushveld,NA,T4.2,Pyric tussock savannas,T4.2 Pyric tussock savannas,23
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SVmd,Maroelaboom Dunefield,NA,T4.2,Pyric tussock savannas,T4.2 Pyric tussock savannas,23
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SVob,Ohangwena Woodland - Bushveld Mosaic,NA,T4.2,Pyric tussock savannas,T4.2 Pyric tussock savannas,23
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SVom,Omaheke Bushveld,NA,T4.2,Pyric tussock savannas,T4.2 Pyric tussock savannas,23
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,SVos,Oshana Kalahari Mosaic,NA,T4.2,Pyric tussock savannas,T4.2 Pyric tussock savannas,23
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,TBbt,Blackthorn Thornbush Savanna,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,TBdc,Duruchaus Camelthorn Savanna,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,TBee,Etjo Erosion Plains,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,TBek,Eastern Khomas Uplands,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,TBhf,Hochfeld Camelthorn Bushveld,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,TBnk,Northern Khomas Rocky Thornveld,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,TBoo,Omatjette Red Umbrellathorn Savanna,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,TBot,Otavi Bushveld,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,TBrc,Rehoboth Camelthorn Savanna,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,TBrk,Rehoboth Koppiesveld,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,TBsk,Southern Kalahari,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,TBso,Southern Omaheke Camelthorn Savanna,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,ZMmk,Zambezi Mopane - Kalahari Mosaic,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
+1/12/2026,Ben Strohbach,2.1,366,nust_namibia_eco_2026,27365,namibia_ecosystems_20261207,MapCode,ZMmw,Zambezi Mopane Woodlands,NA,T4.1,Trophic savannas,T4.1 Trophic savannas,22
