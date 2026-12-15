@@ -1,3 +1,16 @@
+### Cross referencing pipeline run no. 143 on 2026-12-15 02:56 PM AEST
+
+**Changes made**
+- resources/03_cw_tables_GEA
+
+**New folders created**
+- resources/03_cw_tables_GEA/minam_peru_eco_2019
+- resources/03_cw_tables_GEA/minam_peru_eco_2019/per_layer_name
+- resources/03_cw_tables_GEA/unsw_aus_eco_2026
+- resources/03_cw_tables_GEA/unsw_aus_eco_2026/per_layer_name
+
+---
+
 ### Cross referencing pipeline run no. 142 on 2026-12-15 12:41 PM AEST
 
 **Changes made**
