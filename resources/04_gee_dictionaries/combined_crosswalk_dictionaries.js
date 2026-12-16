@@ -894,10 +894,10 @@ var minam_peru_eco_2019 = {
   ee_asset_id: repository.data_catalogue.minam_peru_eco_2019,
   band_layer_name: [''],
   in_class_field_name: ['SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO', 'SIMBOLO'],
-  in_class_value: ['Agri', 'B-aY', 'B-ai', 'B-bY', 'B-ca', 'B-cb', 'B-mY', 'B-tni', 'Bes-cm', 'Bes-in', 'Bes-ll', 'Besr', 'Bo', 'Br-a', 'Br-ma', 'Br-mvoc', 'Bs-cSD', 'BtP', 'Caa', 'Dc', 'Ene-Perené', 'Hc', 'Jal', 'L', 'Lo', 'Ma', 'Mg', 'Min', 'Mx', 'Pa', 'Pac', 'Pf', 'Pha', 'Pjph', 'Pjps', 'Ppal', 'R', 'Shp', 'Urb', 'Var', 'Vsec', 'Zp-gla'],
-  pixel_value: [46, 3, 70, 3, 1, 1, 3, 1, 2, 2, 2, 2, 75, 3, 3, 3, 1, 1, 255, 34, 2, 170, 42, 255, 31, 16, 169, 49, 31, 42, 1, 48, 72, 42, 42, 70, 255, 23, 49, 4, 50, 38],
-  efg_names: ['Annual croplands', 'Tropical/Subtropical montane rainforests', 'Tropical flooded forests and peat forests', 'Tropical/Subtropical montane rainforests', 'Tropical/Subtropical lowland rainforests', 'Tropical/Subtropical lowland rainforests', 'Tropical/Subtropical montane rainforests', 'Tropical/Subtropical lowland rainforests', 'Tropical/Subtropical dry forests and thickets', 'Tropical/Subtropical dry forests and thickets', 'Tropical/Subtropical dry forests and thickets', 'Tropical/Subtropical dry forests and thickets', 'Boreal, temperate and montane peat bogs', 'Tropical/Subtropical montane rainforests', 'Tropical/Subtropical montane rainforests', 'Tropical/Subtropical montane rainforests', 'Tropical/Subtropical lowland rainforests', 'Tropical/Subtropical lowland rainforests', 'Not referable', 'Hyper-arid deserts', 'Tropical/Subtropical dry forests and thickets', 'Coastal saltmarshes and reedbeds', 'Tropical alpine grasslands and herbfields', 'Not referable', 'Succulent or Thorny deserts and semi-deserts', 'Seasonally dry tropical shrublands', 'Intertidal forests and shrublands', 'Urban and industrial ecosystems', 'Succulent or Thorny deserts and semi-deserts', 'Tropical alpine grasslands and herbfields', 'Tropical/Subtropical lowland rainforests', 'Plantations', 'Permanent marshes', 'Tropical alpine grasslands and herbfields', 'Tropical alpine grasslands and herbfields', 'Tropical flooded forests and peat forests', 'Not referable', 'Pyric tussock savannas', 'Urban and industrial ecosystems', 'Tropical heath forests', 'Derived semi-natural pastures and old fields', 'Ice sheets, glaciers and perennial snowfields'],
-  efg_codes: ['T7.1', 'T1.3', 'TF1.1', 'T1.3', 'T1.1', 'T1.1', 'T1.3', 'T1.1', 'T1.2', 'T1.2', 'T1.2', 'T1.2', 'TF1.6', 'T1.3', 'T1.3', 'T1.3', 'T1.1', 'T1.1', 'NOTREF', 'T5.5', 'T1.2', 'MFT1.3', 'T6.5', 'NOTREF', 'T5.2', 'T3.1', 'MFT1.2', 'T7.4', 'T5.2', 'T6.5', 'T1.1', 'T7.3', 'TF1.3', 'T6.5', 'T6.5', 'TF1.1', 'NOTREF', 'T4.2', 'T7.4', 'T1.4', 'T7.5', 'T6.1']
+  in_class_value: ['Agri', 'B-aY', 'B-ai', 'B-bY', 'B-cSD', 'B-ca', 'B-cb', 'B-mY', 'B-tni', 'Bes-cm', 'Bes-in', 'Bes-ll', 'Besr', 'Bo', 'Br-a', 'Br-ma', 'Br-mvoc', 'BtP', 'Caa', 'Dc', 'Ene-PerenÃ©', 'Hc', 'Jal', 'L', 'Lo', 'Ma', 'Mg', 'Min', 'Mx', 'Pa', 'Pac', 'Pf', 'Pha', 'Pjph', 'Pjps', 'Ppal', 'R', 'Shp', 'Urb', 'Var', 'Vsec', 'Zp-gla'],
+  pixel_value: [46, 3, 70, 3, 1, 1, 1, 3, 1, 2, 2, 2, 2, 75, 3, 3, 3, 1, 255, 34, 2, 170, 42, 255, 31, 16, 169, 49, 31, 42, 1, 48, 72, 42, 42, 70, 255, 23, 49, 4, 50, 38],
+  efg_names: ['Annual croplands', 'Tropical/Subtropical montane rainforests', 'Tropical flooded forests and peat forests', 'Tropical/Subtropical montane rainforests', 'Tropical/Subtropical lowland rainforests', 'Tropical/Subtropical lowland rainforests', 'Tropical/Subtropical lowland rainforests', 'Tropical/Subtropical montane rainforests', 'Tropical/Subtropical lowland rainforests', 'Tropical/Subtropical dry forests and thickets', 'Tropical/Subtropical dry forests and thickets', 'Tropical/Subtropical dry forests and thickets', 'Tropical/Subtropical dry forests and thickets', 'Boreal, temperate and montane peat bogs', 'Tropical/Subtropical montane rainforests', 'Tropical/Subtropical montane rainforests', 'Tropical/Subtropical montane rainforests', 'Tropical/Subtropical lowland rainforests', 'Not referable', 'Hyper-arid deserts', 'Tropical/Subtropical dry forests and thickets', 'Coastal saltmarshes and reedbeds', 'Tropical alpine grasslands and herbfields', 'Not referable', 'Succulent or Thorny deserts and semi-deserts', 'Seasonally dry tropical shrublands', 'Intertidal forests and shrublands', 'Urban and industrial ecosystems', 'Succulent or Thorny deserts and semi-deserts', 'Tropical alpine grasslands and herbfields', 'Tropical/Subtropical lowland rainforests', 'Plantations', 'Permanent marshes', 'Tropical alpine grasslands and herbfields', 'Tropical alpine grasslands and herbfields', 'Tropical flooded forests and peat forests', 'Not referable', 'Pyric tussock savannas', 'Urban and industrial ecosystems', 'Tropical heath forests', 'Derived semi-natural pastures and old fields', 'Ice sheets, glaciers and perennial snowfields'],
+  efg_codes: ['T7.1', 'T1.3', 'TF1.1', 'T1.3', 'T1.1', 'T1.1', 'T1.1', 'T1.3', 'T1.1', 'T1.2', 'T1.2', 'T1.2', 'T1.2', 'TF1.6', 'T1.3', 'T1.3', 'T1.3', 'T1.1', 'NOTREF', 'T5.5', 'T1.2', 'MFT1.3', 'T6.5', 'NOTREF', 'T5.2', 'T3.1', 'MFT1.2', 'T7.4', 'T5.2', 'T6.5', 'T1.1', 'T7.3', 'TF1.3', 'T6.5', 'T6.5', 'TF1.1', 'NOTREF', 'T4.2', 'T7.4', 'T1.4', 'T7.5', 'T6.1']
 };
 
 //must_malawi_eco_2024
@@ -1009,8 +1009,8 @@ var nsidc_global_glacier_2023 = {
 var nsidc_nhemis_seaice_2024 = {
   source_id: 69,
   data_id_code: 'nsidc_nhemis_seaice_2024',
-  dataset_year: 2024,
-  vector_raster: 'Raster',
+  dataset_year: null,
+  vector_raster: null,
   ee_asset_id: repository.data_catalogue.nsidc_nhemis_seaice_2024,
   band_layer_name: [''],
   in_class_field_name: ['Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code'],
@@ -1024,8 +1024,8 @@ var nsidc_nhemis_seaice_2024 = {
 var nsidc_shemis_seaice_2023 = {
   source_id: 70,
   data_id_code: 'nsidc_shemis_seaice_2023',
-  dataset_year: 2023,
-  vector_raster: 'Raster',
+  dataset_year: null,
+  vector_raster: null,
   ee_asset_id: repository.data_catalogue.nsidc_shemis_seaice_2023,
   band_layer_name: [''],
   in_class_field_name: ['Raster code', 'Raster code', 'Raster code', 'Raster code', 'Raster code'],
