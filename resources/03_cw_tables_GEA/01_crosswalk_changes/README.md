@@ -1,3 +1,18 @@
+### Cross referencing pipeline run no. 150 on 2026-12-17 12:48 PM AEST
+
+**Changes made**
+- resources/03_cw_tables_GEA
+
+**New folders created**
+- resources/03_cw_tables_GEA/nsidc_nhemis_seaice_2025
+- resources/03_cw_tables_GEA/nsidc_nhemis_seaice_2025/per_layer_name
+- resources/03_cw_tables_GEA/nsidc_shemis_seaice_2025
+- resources/03_cw_tables_GEA/nsidc_shemis_seaice_2025/per_layer_name
+- resources/03_cw_tables_GEA/sanbi_sthafrica_eco_2026
+- resources/03_cw_tables_GEA/sanbi_sthafrica_eco_2026/per_layer_name
+
+---
+
 ### Cross referencing pipeline run no. 149 on 2026-12-17 11:46 AM AEST
 
 **Changes made**
